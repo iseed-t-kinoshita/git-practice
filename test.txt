@@ -4,3 +4,4 @@ This is text from feature-a branch
 second commit from feature-a
 third commit from feature-a
 fourth commit from feature-a
+fifth commit from feature-b
