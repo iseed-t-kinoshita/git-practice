@@ -5,3 +5,4 @@ second commit from feature-a
 third commit from feature-a
 fourth commit from feature-a
 fifth commit from feature-b
+sixth commit from feature-b
